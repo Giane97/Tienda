@@ -1,0 +1,78 @@
+
+/*fondo*/
+html, body {
+    min-height: 100%;
+    background: linear-gradient(135deg, #1891a1, #6b1e59, #1f1157);
+    background-attachment: fixed;
+}
+
+/* Título del catálogo */
+.tit-prod {
+    font-size: 2.5rem;
+    color: #0cf5e9;
+    text-shadow: 0 0 10px rgba(12, 245, 233, 0.5);
+    padding: 20px;
+    border: 2px solid rgba(83, 8, 65, 0.8);
+    border-radius: 16px;
+    background: rgba(0, 0, 0, 0.3);
+    margin: 20px auto;
+    max-width: 80%;
+}
+
+/* Contenedor de productos */
+#productos {
+    padding: 20px;
+}
+
+/* Tarjetas de productos */
+#productos .card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(83, 8, 65, 0.6);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    color: white;
+    height: 100%;
+}
+
+#productos .card:hover {
+    transform: translateY(-10px);
+    border-color: #0cf5e9;
+    box-shadow: 0 10px 25px rgba(12, 245, 233, 0.3);
+}
+
+/* Imágenes de productos */
+#productos .card img {
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px 8px 0 0;
+}
+
+/* Botón de añadir al carrito */
+#productos .card .boton {
+    background: linear-gradient(45deg, #ff6f61, #ff9966);
+    border: none;
+    border-radius: 25px;
+    padding: 10px 20px;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+#productos .card .boton:hover {
+    background: linear-gradient(45deg, #ff9966, #ff6f61);
+    transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .tit-prod {
+        font-size: 1.8rem;
+        padding: 15px;
+    }
+    
+    #productos .card {
+        margin-bottom: 20px;
+    }
+}
+
+

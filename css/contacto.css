@@ -1,0 +1,100 @@
+html, body {
+    min-height: 100%;
+    background: linear-gradient(135deg, #1891a1, #6b1e59, #1f1157);
+    background-attachment: fixed;
+    color: white;
+}
+
+.tit-contacto {
+    font-size: 2.5rem;
+    color: #0cf5e9;
+    text-align: center;
+    padding: 30px;
+    text-shadow: 0 0 10px rgba(12, 245, 233, 0.5);
+}
+
+.subtit-contacto {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: #ddd;
+}
+
+.form-container {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    border: 2px solid rgba(83, 8, 65, 0.6);
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 2px solid rgba(12, 245, 233, 0.3);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.9);
+    color: #333;
+    font-size: 16px;
+}
+
+.formulario input:focus,
+.formulario textarea:focus {
+    outline: none;
+    border-color: #0cf5e9;
+    box-shadow: 0 0 10px rgba(12, 245, 233, 0.5);
+}
+
+.formulario textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+.btn-enviar {
+    background: linear-gradient(45deg, #0cf5e9, #09c6d1);
+    color: #000;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+    width: 100%;
+}
+
+.btn-enviar:hover {
+    background: linear-gradient(45deg, #09c6d1, #0cf5e9);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(12, 245, 233, 0.4);
+}
+
+#productos .card .boton {
+    background: linear-gradient(45deg, #ff6f61, #ff9966);
+    border: none;
+    border-radius: 25px;
+    padding: 10px 20px;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+#productos .card .boton:hover {
+    background: linear-gradient(45deg, #ff9966, #ff6f61);
+    transform: scale(1.05);
+
+}
+/* Responsive */
+@media (max-width: 768px) {
+    .tit-prod {
+        font-size: 1.8rem;
+        padding: 15px;
+    }
+    
+    #productos .card {
+        margin-bottom: 20px;
+    }
+}
